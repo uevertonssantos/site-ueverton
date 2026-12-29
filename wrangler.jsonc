@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  // Precisa ser igual ao nome do Worker no painel do Cloudflare.
+  "name": "throbbing-flower-89d4",
+  "compatibility_date": "2026-12-01",
+  // Só a pasta public vai para o ar.
+  // Os domínios ficam no painel: não acrescente "routes" aqui.
+  "assets": { "directory": "./public" }
+}
