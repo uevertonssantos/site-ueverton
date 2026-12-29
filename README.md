@@ -4,7 +4,7 @@ O site fica em `public/`. Só o que está nessa pasta vai para o ar.
 
 - Textos e links: `public/index.html`
 - Fotos: `public/img/`
-- Álbuns: planilha do Google, cujo link CSV fica em `PLANILHA_CSV`, no `public/index.html`. Enquanto estiver vazio, valem os quatro álbuns escritos ali.
+- Álbuns: planilha do Google, cujo link CSV fica em `PLANILHA_CSV`, no `public/index.html`. Enquanto estiver vazio, valem os sete álbuns escritos ali.
 
 O repositório está conectado ao Worker `throbbing-flower-89d4` no Cloudflare: cada commit na branch `main` publica o site.
 
